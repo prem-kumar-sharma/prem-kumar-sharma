@@ -3,7 +3,7 @@
 <!-- ============================================================= -->
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/363a9fbc-493e-42fc-b4bb-8821ab60322d" width="100%" alt="Prem Kumar Sharma Banner" />
+  <img src="https://raw.githubusercontent.com/prem-kumar-sharma/prem-kumar-sharma/main/profile-banner.png" width="100%" alt="Prem Kumar Sharma Banner" />
 </div>
 
 <div align="center">
