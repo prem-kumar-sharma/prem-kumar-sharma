@@ -277,7 +277,7 @@ I help students find their way in the world of AI. On YouTube as **Insight by Pr
 </a>
 <br/>
 <a href="https://www.linkedin.com/in/prem-kumar-sharma-a499b1201/">
-  <img src="https://img.shields.io/badge/20%2C000%2B%20Audience-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <br/><br/>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=0E75B6&center=true&vCenter=true&width=320&lines=Learn+in+public.;Build+in+public.;Teach+what+you+learn." alt="motto animation" />
@@ -297,17 +297,12 @@ I help students find their way in the world of AI. On YouTube as **Insight by Pr
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prem-kumar-sharma&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0E75B6&icon_color=0E75B6&text_color=ffffff&include_all_commits=true&count_private=true" alt="GitHub Stats" height="180" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=prem-kumar-sharma&theme=tokyonight&hide_border=true&background=0D1117&ring=0E75B6&fire=0E75B6&currStreakLabel=0E75B6" alt="GitHub Streak" height="180" />
 </div>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prem-kumar-sharma&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0E75B6&text_color=ffffff&langs_count=10" alt="Top Languages" height="180" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=prem-kumar-sharma&theme=tokyonight&utcOffset=5.5" alt="Productive Time" height="180" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prem-kumar-sharma&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" alt="Trophies" />
 </div>
 
 <div align="center">
