@@ -8,7 +8,7 @@
 
 <div align="center">
   <a href="https://github.com/prem-kumar-sharma">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=900&color=0E75B6&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Prem+Kumar+%F0%9F%91%8B;AI+Developer+%40+Precog+Lab%2C+IIIT+Hyderabad+%F0%9F%94%AC;Building+SARAL+AI+for+15%2C000%2B+researchers+%F0%9F%A4%96;GenAI+%7C+Agentic+RAG+%7C+LLM+Systems;IIT+Madras+Alumnus+%F0%9F%8E%93" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=900&color=0E75B6&center=true&vCenter=true&width=900&lines=Hi+there%2C+I%27m+Prem+Kumar+%F0%9F%91%8B;MS+by+Research+%28CSE%29+%40+IIIT+Hyderabad+%F0%9F%94%AC;Building+SARAL+AI+%40+Precog+Lab+%F0%9F%A4%96;GenAI+%7C+Agentic+RAG+%7C+LLM+Systems;IIT+Madras+Alumnus+%F0%9F%8E%93" alt="Typing animation" />
   </a>
 </div>
 
@@ -35,7 +35,7 @@
 
 I build AI systems that people actually use, then I teach how they work.
 
-Right now I am an **AI Developer (Research Associate)** at **Precog Lab, IIIT Hyderabad**, working on **SARAL AI**: a platform that turns dense research papers into podcasts, videos and slide decks. It serves **15,000+ researchers**, has processed **22,000+ papers**, and keeps **73% of its users coming back**.
+Right now I am doing my **MS by Research in Computer Science and Engineering** at **IIIT Hyderabad**, working with Prof. Ponnurangam Kumaraguru at **Precog Lab**. I also help build **SARAL AI**: a platform that turns dense research papers into podcasts, videos and slide decks. It serves **15,000+ researchers**, has processed **22,000+ papers**, and keeps **73% of its users coming back**.
 
 Before this I spent a year as a **Pre-Doctoral Fellow at IIT Bombay** on the NPTEL Post-Baccalaureate Fellowship, working with Prof. Vikram M. Gadre on wavelets and time frequency methods for deepfake detection and fingerprint matching. Before that, I architected multi agent GenAI pipelines at **LOQO AI**.
 
@@ -45,7 +45,7 @@ I like problems that run the full depth of the stack: the signal processing math
 <td width="40%" valign="top" align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="coding animation" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/Precog%20Lab-IIIT%20Hyderabad-00599C?style=flat-square&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/IIIT%20Hyderabad-MS%20by%20Research-00599C?style=flat-square&logo=academia&logoColor=white" />
   <br/>
   <img src="https://img.shields.io/badge/IIT%20Madras-BS%20Data%20Science-8A2BE2?style=flat-square&logo=graduation-cap&logoColor=white" />
   <br/>
@@ -56,10 +56,10 @@ I like problems that run the full depth of the stack: the signal processing math
 </tr>
 </table>
 
-- 🔭 **Now:** AI Developer (Research Associate) at **SARAL AI**, Precog Lab, IIIT Hyderabad, with Prof. Ponnurangam Kumaraguru
+- 🔭 **Now:** MS by Research (CSE) at **IIIT Hyderabad** with Prof. Ponnurangam Kumaraguru, and building **SARAL AI** at Precog Lab
 - 🔬 **Before:** Pre-Doctoral Fellow at **IIT Bombay**, Dept. of Electrical Engineering, with Prof. Vikram M. Gadre
 - 💼 **Before that:** Generative AI Engineer at **LOQO AI**, intern to full time
-- 🎓 **Education:** **IIT Madras**, BS in Data Science and Applications, minor in Economics and Finance
+- 🎓 **Education:** **IIIT Hyderabad**, MS by Research in CSE (ongoing) and **IIT Madras**, BS in Data Science and Applications, minor in Economics and Finance
 - 🧑‍🏫 **Alongside:** mentoring at Geekashram, and teaching Python, SQL and data science to anyone who will listen
 - 🌱 **Learning:** diffusion fine tuning, MCP servers, vector database internals
 - 💬 **Ask me about:** agentic RAG, hybrid retrieval, LLM evaluation and guardrails, research workflows, shipping ML to production
@@ -139,7 +139,7 @@ Wavelets and time frequency methods meeting machine learning: wavelet scattering
 
 ```mermaid
 timeline
-    title From Data Science Student to AI Developer
+    title From Data Science Student to MS by Research
     2021 to 2025 : IIT Madras
                  : BS Data Science and Applications
                  : Minor in Economics and Finance
@@ -156,6 +156,9 @@ timeline
                  : AI Developer on SARAL AI
                  : Agentic RAG and media pipelines
                  : 15,000+ researchers reached
+    2027 onward  : IIIT Hyderabad
+                 : MS by Research in CSE
+                 : Working with Prof. Ponnurangam Kumaraguru
 ```
 
 <!-- ============================================================= -->
@@ -260,9 +263,9 @@ timeline
 <tr>
 <td width="62%" valign="top">
 
-I do not just build, I **explain**. On YouTube as **Insight by Prem** and in my writing on LinkedIn, I break down AI research, agentic systems and data science careers for an audience of **20,000+**.
+I help students find their way in the world of AI. On YouTube as **Insight by Prem** and in my writing on LinkedIn, I talk about college, careers and AI research with an audience of **20,000+**. Facts, not hype.
 
-- 📺 **YouTube:** deep dives on GenAI, retrieval and how research actually gets done
+- 📺 **YouTube:** the IIT Madras BS, first research opportunities, and my MS journey at IIIT Hyderabad
 - ✍️ **LinkedIn:** notes from the lab, system breakdowns, career guidance for data science students
 - 🧑‍🏫 **Mentoring:** taking students from their first program to applied AI, project by project
 
